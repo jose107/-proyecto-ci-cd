@@ -1,0 +1,24 @@
+{
+  "name": "proyecto-ci-cd",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jose107/-proyecto-ci-cd.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jose107/-proyecto-ci-cd/issues"
+  },
+  "homepage": "https://github.com/jose107/-proyecto-ci-cd#readme",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
